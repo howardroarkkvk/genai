@@ -18,5 +18,5 @@ print(F.relu(data1))
 
 data2=torch.randn(5)
 print(data2)
-print(F.softmax(data2))
+print(F.softmax(input=data,dim=0))
 
