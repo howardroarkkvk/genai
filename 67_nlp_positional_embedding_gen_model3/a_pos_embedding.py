@@ -7,6 +7,7 @@ embedding=nn.Embedding(context_length,embed_dim)
 print(embedding.state_dict())
 
 
+
 positions =torch.arange(0,context_length)
 print(positions)
 output=embedding(positions)

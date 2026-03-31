@@ -13,7 +13,7 @@ print()
 
 
 
-text_splitter=CharacterTextSplitter(chunk_size=30,chunk_overlap=4,length_function=len,separator="")
+text_splitter=CharacterTextSplitter(chunk_size=10,chunk_overlap=10,length_function=len,separator=" ")
 chunks=text_splitter.split_text(text)
 
 print("Total chunks with overlapp:",len(chunks))

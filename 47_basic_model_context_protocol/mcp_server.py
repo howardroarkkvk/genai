@@ -21,7 +21,7 @@ async def greet(name: str) -> str:
     return f"Hello {name}. Welcome to MCP World!"
 
 def run_server():
-    mcp_server.run(transport='stdio')#
+    mcp_server.run(transport='sse')#
 
 
 if __name__ == "__main__":
